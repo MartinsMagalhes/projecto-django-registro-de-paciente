@@ -1,0 +1,1 @@
+Sistema de cadastro de pacientes desenvolvido para facilitar o gerenciamento de informações clínicas e administrativas em instituições de saúde. A aplicação permite registrar, atualizar e consultar dados pessoais, histórico médico, contatos de emergência e informações relevantes para o atendimento.
